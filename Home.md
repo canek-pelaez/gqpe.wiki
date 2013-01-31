@@ -36,7 +36,6 @@ installation, or/and import them in [Shotwell](http://yorba.org/shotwell/), whic
 `Iptc.Application2.Caption`  as  title,   and  `Xmp.dc.subject`  as  tag
 (inside Shotwell).
 
-
 ## Requirements
 
 You need the following to compile Quick Photo Editor:
@@ -46,3 +45,7 @@ You need the following to compile Quick Photo Editor:
 
 The program is written in Vala, but  you only need Vala if you don't
 use tarballs.
+
+## Screenshots
+
+![Quick Photo Editor](https://github.com/canek-pelaez/projects-screenshots/blob/master/quick-photo-editor/quick-photo-editor.jpg?raw=true)
