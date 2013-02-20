@@ -41,7 +41,7 @@ installation, or/and import them in [Shotwell](http://yorba.org/shotwell/), whic
 You need the following to compile Quick Photo Editor:
 
 * Gtk+-3
-* gexiv2
+* GExiv2
 
 The program is written in Vala, but  you only need Vala if you don't
 use tarballs.
