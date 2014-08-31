@@ -51,4 +51,4 @@ use tarballs.
 
 ![Gtk+ Quick Photo Editor](https://github.com/canek-pelaez/projects-screenshots/blob/master/gqpe/gqpe-1.jpg?raw=true)
 
-![About dialog](https://github.com/canek-pelaez/projects-screenshots/blob/master/gqpe/gqpe-1.jpg?raw=true)
+![About dialog](https://github.com/canek-pelaez/projects-screenshots/blob/master/gqpe/gqpe-2.jpg?raw=true)
