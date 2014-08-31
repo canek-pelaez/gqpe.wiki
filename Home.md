@@ -1,19 +1,19 @@
-# Quick Photo Editor
+# Gtk+ Quick Photo Editor
 
-Quick Photo  Editor is a  small image  tag editor. It's  a companion
-program for [Gallery 3 Uploader](https://github.com/canek-pelaez/g3uploader).
+Gtk+ Quick Photo Editor (GQPE for short) is a small image tag
+editor. It's a companion program for [Gallery 3 Uploader](https://github.com/canek-pelaez/g3uploader).
 
-Since  I only  need  to set  the  `Iptc.Application2.Caption` and  the
-`Exif.Image.Orientation` tags,  this program is intended  to set those
-tags as fast as possible. The  program shows the picture, and allows
-the user  to rotate  it and  to enter  the `Iptc.Application2.Caption`
+Since I only need to set the `Iptc.Application2.Caption` and the
+`Exif.Image.Orientation` tags, this program is intended to set those
+tags as fast as possible. The program shows the picture, and allows
+the user to rotate it and to enter the `Iptc.Application2.Caption`
 tag.
 
-While it can be used with the  mouse, that's not the way is intended
-to be used: all the  available manipulations are possible using only
+While it can be used with the mouse, that's not the way is intended
+to be used: all the available manipulations are possible using only
 the keyboard:
 
-* `Ctrl-Left` and `Crlt-Right`  will rotate the picture to  the left and
+* `[` and `]`  will rotate the picture to  the left and
   right, respectively.
 * `Enter` in  the text entry (if  not empty) will update  the relevant
   tags in the picture and move to  the next one. You need to do this
@@ -41,6 +41,7 @@ installation, or/and import them in [Shotwell](http://yorba.org/shotwell/), whic
 You need the following to compile Quick Photo Editor:
 
 * Gtk+-3
+* libgee-0.8
 * GExiv2
 
 The program is written in Vala, but  you only need Vala if you don't
@@ -48,4 +49,6 @@ use tarballs.
 
 ## Screenshots
 
-![Quick Photo Editor](https://github.com/canek-pelaez/projects-screenshots/blob/master/quick-photo-editor/quick-photo-editor.jpg?raw=true)
+![Gtk+ Quick Photo Editor](https://github.com/canek-pelaez/projects-screenshots/blob/master/gqpe/gqpe-1.jpg?raw=true)
+
+![About dialog](https://github.com/canek-pelaez/projects-screenshots/blob/master/gqpe/gqpe-1.jpg?raw=true)
