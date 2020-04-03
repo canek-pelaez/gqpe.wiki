@@ -49,6 +49,6 @@ use tarballs.
 
 ## Screenshots
 
-![Gtk+ Quick Photo Editor](https://github.com/canek-pelaez/projects-screenshots/blob/master/gqpe/gqpe-1.jpg?raw=true)
+![Gtk+ Quick Photo Editor](https://aztlan.fciencias.unam.mx/gitlab/canek/gqpe/uploads/f69e8278a2e107dec8a41ce1e8c58a9d/gqpe-screenshot.png)
 
 ![About dialog](https://github.com/canek-pelaez/projects-screenshots/blob/master/gqpe/gqpe-2.jpg?raw=true)
